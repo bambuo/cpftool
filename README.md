@@ -2,6 +2,8 @@
 
 巴西 CPF / CNPJ 生成与校验 MCP 服务器（Go 实现，stdio 传输）。
 
+仓库：[github.com/bambuo/cpftool](https://github.com/bambuo/cpftool)
+
 ## 功能来源
 
 对 [cpfgenerator.org](https://cpfgenerator.org/zh) 的分析与映射：
@@ -64,6 +66,16 @@
 | 9 | DF, GO, MS, MT, TO |
 
 ## 构建与测试
+
+### 安装
+
+```bash
+go install github.com/bambuo/cpftool@latest
+```
+
+安装后的可执行文件为 `$(go env GOPATH)/bin/cpftool`，将其填入 MCP 客户端配置的 `command` 即可。
+
+### 从源码构建与测试
 
 ```bash
 go build -o cpftool-mcp .
